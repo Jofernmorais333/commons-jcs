@@ -62,26 +62,26 @@
   <mailingLists>
     <mailingList>
       <name>Jakarta JCS User List Archive</name>
-      <subscribe />
-      <unsubscribe />
+      <subscribe/>
+      <unsubscribe/>
       <archive>https://mail-archives.apache.org/mod_mbox/jakarta-jcs-users/</archive>
     </mailingList>
     <mailingList>
       <name>Jakarta JCS Developer List Archive</name>
-      <subscribe />
-      <unsubscribe />
+      <subscribe/>
+      <unsubscribe/>
       <archive>https://mail-archives.apache.org/mod_mbox/jakarta-jcs-dev/</archive>
     </mailingList>
     <mailingList>
       <name>OLD User List Archive</name>
-      <subscribe />
-      <unsubscribe />
+      <subscribe/>
+      <unsubscribe/>
       <archive>https://mail-archives.apache.org/mod_mbox/jakarta-turbine-jcs-user/</archive>
     </mailingList>
     <mailingList>
       <name>OLD Developer List Archive</name>
-      <subscribe />
-      <unsubscribe />
+      <subscribe/>
+      <unsubscribe/>
       <archive>https://mail-archives.apache.org/mod_mbox/jakarta-turbine-jcs-dev/</archive>
     </mailingList>
     <mailingList>
@@ -159,19 +159,19 @@
       <id>asmuts</id>
       <name>Aaron Smuts</name>
       <email>asmuts@apache.org</email>
-      <organization />
+      <organization/>
     </developer>
     <developer>
       <id>jtaylor</id>
       <name>James Taylor</name>
       <email>james@jamestaylor.org</email>
-      <organization />
+      <organization/>
     </developer>
     <developer>
       <id>hchar</id>
       <name>Hanson Char</name>
       <email>hchar@apache.org</email>
-      <organization />
+      <organization/>
     </developer>
     <developer>
       <id>tsavo</id>
@@ -183,13 +183,13 @@
       <id>tv</id>
       <name>Thomas Vandahl</name>
       <email>tv@apache.org</email>
-      <organization />
+      <organization/>
     </developer>
     <developer>
       <id>rmannibucau</id>
       <name>Romain Manni-Bucau</name>
       <email>rmannibucau@apache.org</email>
-      <organization />
+      <organization/>
     </developer>
   </developers>
 
@@ -552,7 +552,7 @@
     <jsr107.api.version>1.0.1</jsr107.api.version>
     <commons.collections.version>4.5.0</commons.collections.version>
     <commons.text.version>1.14.0</commons.text.version>
-    <commons.lang.version>3.19.0</commons.lang.version>
+    <commons.lang.version>3.20.0</commons.lang.version>
 
     <test.type>Unit</test.type>
     <doclint>none</doclint>
